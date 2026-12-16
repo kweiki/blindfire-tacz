@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="blindfire"
+version="1.0.0"
+displayName="TaCZ Blind Fire"
+description='''Adds a blind-fire stance to Timeless and Classics Zero: hold your gun above your head and fire over cover.'''
+
+[[dependencies.blindfire]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.blindfire]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.blindfire]]
+modId="tacz"
+mandatory=true
+versionRange="[1.0.0,)"
+ordering="AFTER"
+side="BOTH"
